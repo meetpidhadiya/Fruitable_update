@@ -1,0 +1,153 @@
+{% load static%}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Food Ordering Admin</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+            <link href="{% static 'css\admin_panel.css' %}" rel="stylesheet">
+
+</head>
+<body>
+
+<div class="container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <div class="profile">
+            <img src="https://i.imgur.com/0y0y0y0.png" alt="admin">
+            <h3>Admin</h3>
+        </div>
+
+        <ul class="menu">
+            <li class="active"><i class="fas fa-home"></i> Dashboard</li>
+            
+            <li><a href="{% url 'crud'%}"><i class="fas fa-users" ></i></a> Reg Users</li>
+
+            <li><i class="fas fa-list"></i> Food Category</li>
+            <li><i class="fas fa-utensils"></i> Food Menu</li>
+            <li><i class="fas fa-shopping-cart"></i> Orders</li>
+            <li><i class="fas fa-calendar"></i> B/w Dates Report</li>
+            <li><i class="fas fa-search"></i> Search</li>
+            <li><i class="fas fa-star"></i> Manage Reviews</li>
+        </ul>
+    </aside>
+
+    <!-- MAIN -->
+    <main class="main">
+
+        <!-- HEADER -->
+        <header class="header">
+            <h2>🍴 Food Ordering System</h2>
+            <div class="header-right">
+                <i class="fas fa-bell"></i>
+                <button class="logout">Logout</button>
+            </div>
+        </header>
+
+        <!-- DASHBOARD CARDS -->
+        <section class="cards">
+
+            <div class="card blue">
+                <h4>Total Orders</h4>
+                <p>3</p>
+                <i class="fas fa-shopping-cart"></i>
+            </div>
+
+            <div class="card gray">
+                <h4>New Orders</h4>
+                <p>1</p>
+                <i class="fas fa-cart-plus"></i>
+            </div>
+
+            <div class="card cyan">
+                <h4>Confirmed Orders</h4>
+                <p>1</p>
+                <i class="fas fa-check-circle"></i>
+            </div>
+
+            <div class="card yellow">
+                <h4>Food Being Prepared</h4>
+                <p>0</p>
+                <i class="fas fa-utensils"></i>
+            </div>
+
+            <div class="card dark">
+                <h4>Food Pickup</h4>
+                <p>0</p>
+                <i class="fas fa-motorcycle"></i>
+            </div>
+
+            <div class="card green">
+                <h4>Food Delivered</h4>
+                <p>1</p>
+                <i class="fas fa-truck"></i>
+            </div>
+
+            <div class="card red">
+                <h4>Cancelled Orders</h4>
+                <p>0</p>
+                <i class="fas fa-times-circle"></i>
+            </div>
+
+            <div class="card blue">
+                <h4>Total Users</h4>
+                <p>1</p>
+                <i class="fas fa-users"></i>
+            </div>
+
+            <div class="card cyan">
+                <h4>Today's Sales</h4>
+                <p>₹0</p>
+                <i class="fas fa-coins"></i>
+            </div>
+
+            <div class="card gray">
+                <h4>This Week's Sales</h4>
+                <p>₹0</p>
+                <i class="fas fa-calendar-week"></i>
+            </div>
+
+            <div class="card dark">
+                <h4>This Month's Sales</h4>
+                <p>₹0</p>
+                <i class="fas fa-calendar-alt"></i>
+            </div>
+
+            <div class="card green">
+                <h4>This Year's Sales</h4>
+                <p>₹0</p>
+                <i class="fas fa-calendar"></i>
+            </div>
+
+            <div class="card yellow">
+                <h4>Total Categories</h4>
+                <p>7</p>
+                <i class="fas fa-list"></i>
+            </div>
+
+            <div class="card gray">
+                <h4>Total Wishlists</h4>
+                <p>0</p>
+                <i class="fas fa-heart"></i>
+            </div>
+
+            <div class="card blue">
+                <h4>Total Reviews</h4>
+                <p>0</p>
+                <i class="fas fa-star"></i>
+            </div>
+
+            <div class="card logo">
+                <h3>Food Ordering<br><span>System</span></h3>
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+</body>
+</html>
